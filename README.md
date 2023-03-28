@@ -76,9 +76,9 @@ $ yarn global add electron
 ```
 
 And then, open Synthea via Electron directly (from the Synthea repository folder). The optional
-`--debug` argument enables the developer tools at load.
+`--devtools` argument enables the developer tools at load.
 ```
-$ npx electron . [ --debug ]
+$ npx electron . [ --devtools ]
 ```
 
 

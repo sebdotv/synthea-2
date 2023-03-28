@@ -16,8 +16,8 @@ let mainWindow;
 let menu;
 
 let DEBUG_MODE;
-// Developers, wanna see what's going on? >> $ npx electron . --debug
-DEBUG_MODE = process.argv.indexOf('--debug') !== -1;
+// Developers, wanna see what's going on? >> $ npx electron . --devtools
+DEBUG_MODE = process.argv.indexOf('--devtools') !== -1;
 
 
 function browseCloudProjects() {
